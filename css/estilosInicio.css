@@ -1,0 +1,226 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+:root{
+    --colorPrincipal:#026465;
+    --colorLetraFondoOscuro:#ffffff;
+    --colorLetraFondoClaro:#002728;
+    --colorSecundarioCajasContenido:#fbf5b9;
+    --colorTituloFondoFormulario: #002728;
+}
+
+p, div, li, h1, h2, h3, h4, h5, h6, a, span {
+    overflow-wrap: break-word;    
+    word-wrap: break-word;        
+    hyphens: auto;
+}
+
+/* === CONTENEDOR CENTRAL=== */
+header,
+nav,
+.main,
+footer {
+    width: 90%;
+    margin-left: auto;
+    margin-right: auto;             
+}
+
+/*======HEADER Y FOODER======*/
+header{
+    background-image: url("../image/patronHuellas.jpg");
+    height: 200px;
+    background-size: 60%;
+    background-position: right;
+    border-radius:  50px 50px 0px 0px;
+    
+    
+}
+header h1,
+header h2{
+    padding-left:12%;
+}
+header .tituloPrincipal{
+    padding-left: 27%;
+}
+header h1{
+    font-size:4.4em;
+    color: var(--colorLetraFondoClaro);
+}
+.contEncabezado {
+    display: flex;
+    justify-content: space-between;
+    height: 200px;
+    padding: 0 5%;
+}
+.imagenesEncabezado{
+    height: 200px;
+    margin: 11px;
+}
+
+footer{
+    background-color:var(--colorPrincipal);
+    height: 80px;
+    text-align: center;
+    border-radius:  0px 0px 50px 50px;
+    margin-top: 25px;
+}
+footer h3{
+    font-size: 20px;
+    color: var(--colorLetraFondoOscuro);
+}
+/*======Menu Navegación======*/
+nav{
+    background-color:var(--colorPrincipal);
+    border-radius:  0px 0px 50px 50px;
+    height: 60px;
+    text-align: center;
+}
+nav ul{
+    display: flex;
+    list-style-type: none;
+    align-items: center;
+    justify-content: center;
+    padding-top: 9px;
+}
+
+nav a,
+nav h1{
+    padding: 15px;
+    color: var(--colorLetraFondoOscuro);
+    text-decoration: none;
+    font-size: 30px;
+    font-weight: bold;
+    padding: 0px 40px;
+}
+
+            /*Contenido Principal*/
+.main {
+    display: grid;
+    grid-template-columns: 65% 35%;
+    margin-top: 0.5%;
+    margin-bottom: 0.5%;
+    
+}
+
+.contenido{
+    display: block;
+    min-height: 600px;
+    padding: 5px;
+    
+}
+.contCuidaTuPerro{
+    background-color: var(--colorSecundarioCajasContenido);
+    border-radius: 5px;
+    min-height: 50%;
+    border-radius:  50px 50px 0px 0px ;
+    margin-bottom: 15px;
+    padding-right: 2%;
+    padding-left: 5%;
+    padding-top: 2%;
+    
+    
+}
+.contCuidaTuPerro h2{
+    font-size: 30px;
+    margin-bottom: 1%
+}
+.contCuidaTuPerro p{
+    font-size: 20px;
+}
+.contCuidaTuPerro a{
+    font-size: 18px;
+}
+.contCuidaTuPerro .perroGolden{
+    
+    max-width: 40%;
+    height: auto;
+    float: right;
+    border: 2px solid black;
+}
+
+.contSalirViaje{
+    background-color: var(--colorSecundarioCajasContenido);
+    min-height: 50%;
+    border-radius:  0px 0px 50px 50px;
+    margin-bottom: 15px;
+    padding-left: 5%;
+    padding-top: 2%;
+    padding-right: 2%;
+}
+.contSalirViaje h2{
+    font-size: 30px;
+    margin-bottom: 1%
+}
+.contSalirViaje p{
+    font-size: 20px;
+}
+.contSalirViaje .tazitaTe{
+    max-width: 40%;
+    height: auto;
+    float: right;
+    border: 2px solid black;
+}
+.contSalirViaje a{
+    font-size: 18px;
+}
+
+/* FORMULARIO */
+.solicitarCita {
+    padding: 5px;
+    padding-left: 20px;
+}
+
+table {
+    background-color: var(--colorPrincipal);
+    border-radius: 20px;
+    width: 100%;
+    padding: 20px;
+    border-collapse: collapse;   /* ← elimina los espacios entre celdas */
+    border-spacing: 0;
+}
+
+.tituloFormulario h3 {
+    text-align: center;
+    font-size: 30px;
+    color: white;
+    margin-bottom: 15px;
+}
+
+td {
+    padding: 12px 15px; /*vertical | horizontal*/
+
+}
+
+label {
+    font-size: 23px;
+    font-weight: bold;
+    color: white;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+}
+
+.botonValidar {
+    background-color: var(--colorSecundarioCajasContenido);
+    color: var(--colorPrincipal);
+    font-size: 20px;
+    font-weight: bold;
+    padding: 15px 40px;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+}
+
+.filaTituloFormulario{
+    background-color: var(--colorTituloFondoFormulario);
+    
+}
+.filaTituloFormulario td{
+    border-radius: 20px 20px 0px 0px;
+}
