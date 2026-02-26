@@ -250,6 +250,7 @@ input {
         font-size: 1rem ;
         text-align: center;
         padding: 0;
+        padding-top: 5%;
     }
     .contEncabezado{
         flex-direction: column;
@@ -266,7 +267,7 @@ input {
     footer{
         height: 50px;
         border-radius: 0px 0px 25px 25px;
-        margin-top: 10px;
+        margin-top: 4px;
     }
     footer h3{
         font-size: 0.8rem;
@@ -304,17 +305,17 @@ input {
     .contCuidaTuPerro h2,
     .contSalirViaje h2{
         font-size: 1.6rem;
-        order: 1;
+        /* order: 1; */
     }
     .contCuidaTuPerro p,
     .contSalirViaje p{
         font-size: 1.05rem;
-        order: 2;
+        /* order: 2; */
     }
     .contCuidaTuPerro a,
     .contSalirViaje a{
         font-size: 1rem;
-        order: 4;
+       /*  order: 4; */
     }
     .contCuidaTuPerro .perroGolden,
     .contSalirViaje .tazitaTe{
@@ -323,7 +324,28 @@ input {
         height: auto;
         display: block;
         margin: 10px auto;
-        order: 3;
+        /* order: 3; */
         
+    }
+    /* FORMULARIO */
+    .solicitarCita{
+        padding: 5px;
+    }
+    table{
+        border-radius: 15px;
+    }
+    .tituloFormulario h3{
+        font-size: 1.8rem;
+    }
+    label{
+        font-size: 1.3rem;
+    }
+    .botonValidar{
+        padding: 10px 20px;
+        font-size: 1rem;
+        border-radius: 25px;
+    }
+    .filaTituloFormulario td{
+        border-radius: 15px 15px 0px 0px;
     }
 }
