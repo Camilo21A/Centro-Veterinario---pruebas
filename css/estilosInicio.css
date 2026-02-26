@@ -227,6 +227,13 @@ input {
 
 /* MÓVILES  (hasta 600px)*/
 @media (max-width: 600px) {
+
+    header,
+    nav,
+    .main,
+    footer {
+    width: 100%;             
+}
     /*======HEADER Y FOODER======*/
     header{
       height: auto;
